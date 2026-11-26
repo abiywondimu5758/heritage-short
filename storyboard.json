@@ -1,0 +1,226 @@
+{
+  "schema_version": "1.0",
+  "project_id": "buna-tetu-heritage-short",
+  "title": "ቡና ጠጡ — Generations Over the Coffee Ceremony",
+  "is_sample": false,
+  "description": "An intimate 77-second Ethiopian heritage short following an elder grandmother and her young granddaughter through the traditional Buna coffee ceremony, celebrating patience, presence, and intergenerational memory.",
+  "characters": {
+    "emama": {
+      "name": "Emama (The Grandmother)",
+      "description": "An elderly Ethiopian woman in her seventies with a natural medium-to-deep brown Ethiopian complexion, warm expressive dark eyes, natural wrinkles and age lines, and silver-white hair tucked softly under a white handwoven cotton netela scarf with an earth-toned tibeb border.",
+      "reference_image": "outputs/references/char_emama.png"
+    },
+    "granddaughter": {
+      "name": "The Granddaughter",
+      "description": "An Ethiopian pre-teen girl approximately 11 years old (older child, not a toddler), natural medium-to-deep brown Ethiopian complexion matching her grandmother, neat braided hair, wearing a simple cream traditional woven cotton dress with a subtle tibeb hem, warm curious expression.",
+      "reference_image": "outputs/references/char_granddaughter.png"
+    }
+  },
+  "styles": {
+    "buna_warm_cinema": {
+      "description": "Natural morning window light filtering through gentle frankincense and coffee smoke, 35mm documentary cinema aesthetic, rich warm terracotta, clay black, unbleached cotton white, and fresh ketema grass green, shallow depth of field, respectful authentic Ethiopian interior, key subjects centered within the middle safe framing zone for both 16:9 and 9:16 crops.",
+      "negative_prompt": "modern neon, plastic textures, distorted hands, extra fingers, watermark, text overlay, western coffee shop, european teapot, kettle lid",
+      "palette": "warm ochre, charcoal ember orange, clay black, unbleached cotton white, ketema leaf green"
+    }
+  },
+  "music": {
+    "prompt": "Gentle Ethiopian Tizita minor-pentatonic acoustic instrumental featuring soft plucked krar strings and warm breathy washint flute, intimate, unhurried, and emotionally resonant.",
+    "seed": 5101,
+    "mood": "warm-nostalgic",
+    "bpm": 72,
+    "candidates": 3,
+    "license_fallback": null
+  },
+  "end_card": {
+    "duration": 5.0,
+    "title": "MADE WITH AI",
+    "disclosure_text": "This short film was created using AI generation tools (visuals, motion, voice synthesis, and score) directed from a reproducible storyboard.",
+    "credits": [
+      "Buna Tetu — Heritage Short",
+      "Amharic Narration & English Subtitles"
+    ]
+  },
+  "shots": [
+    {
+      "id": "shot_01",
+      "narrative_purpose": "Establish the sacred morning stillness as fresh ketema grass and glowing embers set the ceremony space.",
+      "narration": {
+        "amharic": "ጠዋት በቤቱ ወለል ላይ ለምለም ቄጠማ ሲነጠፍ፣ የቀኑ ሰላም ይጀምራል።",
+        "english_subtitle": "When fresh green grass is laid across the floor at dawn, the day's peace begins.",
+        "pronunciation_notes": "Warm, unhurried opening; clear pronunciation of ቄጠማ (ketema)."
+      },
+      "duration": 7.0,
+      "visual_prompt": "Low warm sunlight streaming across a quiet Ethiopian living room floor covered with fresh green ketema grass beside a glowing clay charcoal brazier.",
+      "motion_prompt": "Slow gentle push-in over fresh green grass toward glowing embers.",
+      "seed": 2101,
+      "style_ref": "buna_warm_cinema",
+      "music_cue": "soft_tizita_intro",
+      "character_refs": [],
+      "keyframe_count": 1,
+      "camera": { "motion": "zoom_in", "intensity": 0.07 }
+    },
+    {
+      "id": "shot_02",
+      "narrative_purpose": "Introduce Emama and establish her practiced, unhurried care as she washes the raw green coffee beans.",
+      "narration": {
+        "amharic": "አያት በጸጥታ የቡናውን ፍሬ ታጥባለች፤ እጆቿ የዓመታትን ትዕግሥት ይናገራሉ።",
+        "english_subtitle": "The grandmother washes the green coffee beans in quiet stillness; her hands speak of years of patience.",
+        "pronunciation_notes": "Gentle reverence; brief natural pause at the semicolon."
+      },
+      "duration": 9.5,
+      "visual_prompt": "Medium close-up inside a warm sunlit Ethiopian home: Emama wearing her white woven cotton netela shawl, both hands clearly visible inside a shallow wide clay bowl filled with sparkling water and raw green Ethiopian coffee beans, gently swirling and rinsing the wet green beans in water with morning window light catching the ripples.",
+      "motion_prompt": "Subtle steady framing with slight slow push-in toward Emama's hands.",
+      "seed": 2102,
+      "style_ref": "buna_warm_cinema",
+      "music_cue": "gentle_krar_enter",
+      "character_refs": ["emama"],
+      "keyframe_count": 1,
+      "camera": { "motion": "zoom_in", "intensity": 0.06 }
+    },
+    {
+      "id": "shot_03",
+      "narrative_purpose": "Introduce the granddaughter and show the quiet bond of observation between generations.",
+      "narration": {
+        "amharic": "የልጅ ልጇ ከጎኗ ተቀምጣ፣ ቡናው በብረት ምጣድ ላይ ሲቆላ በትኩረት ትመለከታለች።",
+        "english_subtitle": "Her granddaughter sits beside her, watching closely as the beans roast on the pan.",
+        "pronunciation_notes": "Clear articulation of ምጣድ (mitad)."
+      },
+      "duration": 7.8,
+      "visual_prompt": "Medium two-shot in three-quarter side profile inside the warm sunlit Ethiopian home: Emama seated on a low stool stirring green coffee beans on a flat black iron mitad pan over glowing red charcoal, while her 10-to-12-year-old Ethiopian granddaughter in braided hair and a cream woven habesha dress sits close beside her, both facing the roasting pan and looking down attentively at the beans rather than the camera.",
+      "motion_prompt": "Gentle pan right from the roasting pan toward the granddaughter's attentive face.",
+      "seed": 2103,
+      "style_ref": "buna_warm_cinema",
+      "music_cue": "warm_melody_motif",
+      "character_refs": ["emama", "granddaughter"],
+      "keyframe_count": 1,
+      "camera": { "motion": "pan_right", "intensity": 0.07 }
+    },
+    {
+      "id": "shot_04",
+      "narrative_purpose": "Sensory transformation: show the beans darkening and releasing fragrant smoke as time slows down.",
+      "narration": {
+        "amharic": "አረንጓዴው ፍሬ ቀስ በቀስ ወደ ጥቁር ወርቅ ሲለወጥ፣ ጣፋጭ መዓዛ ቤቱን ይሞላል።",
+        "english_subtitle": "As green beans slowly turn to dark gold, a warm aroma fills the home.",
+        "pronunciation_notes": "Unhurried pacing on ቀስ በቀስ (slowly, bit by bit)."
+      },
+      "duration": 7.5,
+      "visual_prompt": "Overhead close-up looking straight down at a wide flat round black iron Ethiopian mitad roasting pan resting directly over glowing red charcoal embers (no bowl): raw green coffee beans and glossy dark-brown roasted coffee beans mixing together as they roast, with gentle wisps of white aromatic smoke curling upward through warm morning sunbeams.",
+      "motion_prompt": "Slow pull-back as aromatic smoke curls upward from the glistening beans.",
+      "seed": 2104,
+      "style_ref": "buna_warm_cinema",
+      "music_cue": "aroma_swell",
+      "character_refs": [],
+      "keyframe_count": 1,
+      "camera": { "motion": "zoom_out", "intensity": 0.07 }
+    },
+    {
+      "id": "shot_05",
+      "narrative_purpose": "Highlight the tender cultural gesture of sharing the roast's fragrance as an act of affection.",
+      "narration": {
+        "amharic": "አያት የቡናውን ጢስ በእጇ ወደ ልጅቷ ትመራለች፤ በፈገግታም የልቧን ፍቅር ትገልጻለች።",
+        "english_subtitle": "Grandmother guides the fragrant smoke toward the girl, expressing love through a gentle smile.",
+        "pronunciation_notes": "Warm affectionate tone."
+      },
+      "duration": 9.2,
+      "visual_prompt": "Centered medium two-shot inside a warm sunlit Ethiopian home: Emama smiling gently with mouth closed as she waves her open hand to waft fragrant coffee roast smoke rising from a dark iron roasting pan on embers below toward her granddaughter, who leans in happily to breathe the aroma.",
+      "motion_prompt": "Slow pan left following the drifting ribbon of smoke between Emama and the girl.",
+      "seed": 2105,
+      "style_ref": "buna_warm_cinema",
+      "music_cue": "tender_flute_phrase",
+      "character_refs": ["emama", "granddaughter"],
+      "keyframe_count": 1,
+      "camera": { "motion": "pan_left", "intensity": 0.06 }
+    },
+    {
+      "id": "shot_06",
+      "narrative_purpose": "Convey rhythm, craft, and spiritual stillness through pounding the beans and rising frankincense.",
+      "narration": {
+        "amharic": "በሙቀጫ ሲወቀጥ ዜማው ይሰማል፤ የዕጣኑም ጢስ እንደ ጸሎት ወደ ላይ ይወጣል።",
+        "english_subtitle": "The mortar's steady rhythm rings out, while frankincense smoke rises like a quiet prayer.",
+        "pronunciation_notes": "Clear pronunciation of ሙቀጫ (mukecha) and ዕጣኑም (itanum)."
+      },
+      "duration": 7.5,
+      "visual_prompt": "Centered wider medium shot of Emama alone inside the sunlit Ethiopian home (no other people or extra hands in frame): seated on a low wooden stool with a tall carved wooden Ethiopian mukecha mortar resting between her knees, gripping a long straight wooden zenzena pestle with only her own two anatomically natural hands as she pounds dark roasted coffee beans inside the mortar, while pale frankincense smoke curls gently from a small clay etan incense burner on the floor beside her.",
+      "motion_prompt": "Subtle push-in toward the rising spiral of frankincense smoke.",
+      "seed": 2106,
+      "style_ref": "buna_warm_cinema",
+      "music_cue": "rhythmic_pulse",
+      "character_refs": ["emama"],
+      "keyframe_count": 1,
+      "camera": { "motion": "zoom_in", "intensity": 0.07 }
+    },
+    {
+      "id": "shot_07",
+      "narrative_purpose": "Build quiet anticipation as the clay jebena brews the first round, Abol.",
+      "narration": {
+        "amharic": "ጥቁሩ ጀበና በፍም ላይ ተቀምጦ፣ የመጀመሪያውን አቦል በትዕግሥት ይጠብቃል።",
+        "english_subtitle": "The black clay jebena rests on the embers, patiently brewing the first pour, Abol.",
+        "pronunciation_notes": "Natural emphasis on ጀበና (jebena) and አቦል (Abol)."
+      },
+      "duration": 7.0,
+      "visual_prompt": "Centered close-up of an authentic traditional Ethiopian burnished black clay jebena (rounded spherical belly, tall narrow vertical cylindrical neck plugged with a small woven stopper, curved side handle, and thin angled pouring spout; not a teapot or kettle) resting on glowing orange charcoal embers beside a woven basket stand, delicate steam rising from the narrow spout.",
+      "motion_prompt": "Slow gentle zoom out revealing embers and woven basket stand beside the brazier.",
+      "seed": 2107,
+      "style_ref": "buna_warm_cinema",
+      "music_cue": "anticipation_hold",
+      "character_refs": [],
+      "keyframe_count": 1,
+      "camera": { "motion": "zoom_out", "intensity": 0.06 }
+    },
+    {
+      "id": "shot_08",
+      "narrative_purpose": "Visual climax of the ritual: the graceful high pour into lined cini cups.",
+      "narration": {
+        "amharic": "ከፍ ተደርጎ ሲቀዳ ቡናው እንደ ሐር ይወርዳል፤ ትንንሾቹ ሲኒዎች በክብር ይሞላሉ።",
+        "english_subtitle": "Poured from high above, the coffee flows like silk, filling each tiny cup with grace.",
+        "pronunciation_notes": "Measured cadence matching the smooth pour; clear ሲኒዎች (ciniwoch).",
+        "seed": 2108
+      },
+      "duration": 8.8,
+      "visual_prompt": "Centered waist-up three-quarter shot inside the warm sunlit Ethiopian home: Emama seated behind a wooden rekebot tray, her raised right hand clearly gripping the curved handle of a tall narrow-necked spherical black clay Ethiopian jebena (with slender vertical neck, straw stopper, and angled spout; never floating), pouring a single glossy thin stream of dark coffee directly into small white handleless porcelain cini cups arranged neatly on the wooden tray below (only white porcelain cini cups on the tray, no extra bowls).",
+      "motion_prompt": "Slow steady zoom in on the continuous coffee stream and rising steam.",
+      "seed": 2208,
+      "style_ref": "buna_warm_cinema",
+      "music_cue": "ceremony_peak",
+      "character_refs": ["emama"],
+      "keyframe_count": 1,
+      "camera": { "motion": "zoom_in", "intensity": 0.08 }
+    },
+    {
+      "id": "shot_09",
+      "narrative_purpose": "Deliver the cultural heart of Buna Tetu: passing hospitality and belonging from elder to youth.",
+      "narration": {
+        "amharic": "«ቡና ጠጡ» የሚለው ጥሪ ከቃል በላይ ነው፤ ትውልድን ከትውልድ የሚያስተሳስር ድልድይ ነው።",
+        "english_subtitle": "'Come drink coffee' is more than an invitation; it is a bridge binding generation to generation.",
+        "pronunciation_notes": "Warm, slightly elevated clarity on «ቡና ጠጡ» (Buna tetu)."
+      },
+      "duration": 7.5,
+      "visual_prompt": "Intimate two-shot focusing on Emama offering a steaming porcelain cini cup to her granddaughter, both hands meeting gently with warm mutual respect.",
+      "motion_prompt": "Gentle lateral drift right across their joined hands and faces.",
+      "seed": 2109,
+      "style_ref": "buna_warm_cinema",
+      "music_cue": "emotional_bridge",
+      "character_refs": ["emama", "granddaughter"],
+      "keyframe_count": 1,
+      "camera": { "motion": "pan_right", "intensity": 0.06 }
+    },
+    {
+      "id": "shot_10",
+      "narrative_purpose": "Closing image leaving the viewer with lasting warmth, stillness, and continuity.",
+      "narration": {
+        "amharic": "ጊዜ ቢፈጥንም፣ በአንድ ሲኒ ቡና ውስጥ የቀደመው ፍቅርና ቅርስ ሕያው ሆኖ ይኖራል።",
+        "english_subtitle": "Even as the world hurries on, ancestral love and heritage stay alive inside a single cup.",
+        "pronunciation_notes": "Reflective, gentle closing cadence."
+      },
+      "duration": 8.2,
+      "visual_prompt": "Centered wide warm indoor closing shot inside the same sunlit Ethiopian mud-plaster living room as earlier scenes (indoors with warm earthen walls and sunlit wooden window, never outdoors): Emama and her 10-to-12-year-old granddaughter seated peacefully side by side on a woven reed mat over fresh green ketema grass strewn on the indoor floor, each holding a small white handleless porcelain cini coffee cup with gentle wisps of steam, sharing a warm gentle smile in golden morning window light.",
+      "motion_prompt": "Slow quiet pull-back into wide room perspective as light lingers.",
+      "seed": 2110,
+      "style_ref": "buna_warm_cinema",
+      "music_cue": "gentle_tizita_outro",
+      "character_refs": ["emama", "granddaughter"],
+      "keyframe_count": 1,
+      "camera": { "motion": "zoom_out", "intensity": 0.07 }
+    }
+  ]
+}

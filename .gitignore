@@ -1,0 +1,34 @@
+# Secrets and environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated media and pipeline cache artifacts (keep directory .gitkeep files and required storyboard references)
+outputs/keyframes/*
+!outputs/keyframes/.gitkeep
+outputs/shots/*
+!outputs/shots/.gitkeep
+outputs/narration/*
+!outputs/narration/.gitkeep
+outputs/music/*
+!outputs/music/.gitkeep
+outputs/final/*
+!outputs/final/.gitkeep
+outputs/tests/
+outputs/narration.zip
+outputs/references/v1_backup/
+outputs/references/*.meta.json
+outputs/references/reference_sheet.png
+
+# OS
+.DS_Store
